@@ -22,15 +22,10 @@ Backend and smart contract developer working mostly with **Node.js**, **TypeScri
   <img src="https://skillicons.dev/icons?i=nodejs,js,ts,solidity,ethereum,express,postgres,mongodb,redis,docker,git,github&theme=dark" alt="Tech Stack" />
 </p>
 
-## GitHub Stats
+## GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MerckxDev&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MerckxDev&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MerckxDev&theme=github_dark&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=MerckxDev&theme=dark&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ## Connect
